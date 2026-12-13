@@ -29,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      GMAIL_USER: haberldavid390@gmail.com
+      GMAIL_USER: karibuclaude@gmail.com
       GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
       NOTIFY_TO: davidhaberl.ai@hotmail.com
       NEWSLETTER_FROM: ${{ inputs.absender || 'newsletter@bistro-grossartig.at' }}
